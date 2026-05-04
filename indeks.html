@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Praktikum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <header>
+            <h1>Laporan Praktikum</h1>
+            <div class="line1"></div>
+            <div class="line2"></div>
+        </header>
+
+    <div class="container">
+
+    <h2>Soal dan Jawaban Laporan Teori</h2>
+   
+    <div class="accordion" onclick="toggle(this)">
+        1. Pertanyaan seputar tag <span>▼</span>
+    </div>
+    <div class="panel">
+        <p><b>a.</b><b> Apa yang dimaksud dengan tag pada html?</b></p>
+            <p> Tag pada HTML adalah penanda atau kode khusus yang digunakan untuk memberi tahu browser bagaimana cara menampilkan dan mengatur isi dari sebuah halaman web. </p>
+        <p><b>b.</b><b> Apa itu pembuka dan penutup tag? Apakah hal tersebut terdapat pada semua jenis tag?</b></p>
+            <p> Tag pembuka dan tag penutup adalah bagian dari elemen HTML yang digunakan untuk membungkus konten. 
+                Tag pembuka ditulis di awal seperti &lt;div&gt;, sedangkan tag penutup ditulis di akhir dengan tanda garis miring seperti &lt;/div&gt;, 
+                yang berfungsi menandai awal dan akhir elemen agar dipahami oleh browser. Namun, tidak semua tag memiliki pasangan penutup. 
+                Ada tag tunggal (self-closing) seperti &lt;img&gt;, &lt;br&gt;, dan &lt;hr&gt; yang tidak memerlukan penutup karena tidak membungkus konten. </p>
+    </div>
+
+    <div class="accordion" onclick="toggle(this)">
+        2. Pertanyaan seputar element <span>▼</span>
+    </div>
+    <div class="panel">
+        <p><b>a.</b><b> Apa yang dimaksud dengan element?</b></p>
+            <p>Elemen dalam HTML adalah keseluruhan bagian yang terdiri dari tag pembuka, isi (konten), dan tag penutup yang membentuk satu kesatuan. 
+                Elemen digunakan untuk menyusun struktur halaman web agar lebih teratur dan mudah dipahami oleh browser. </p>
+        <p><b>b.</b><b> Apa yang dimaksud dengan tagname, atribute dan content pada element?</b></p>
+            <p>Tagname adalah nama dari tag HTML yang menunjukkan jenis atau fungsi elemen dalam halaman web, seperti &lt;p&gt;, &lt;h1&gt;, &lt;a&gt;Tagname membantu browser memahami cara 
+                menampilkan elemen tersebut. Atribut adalah informasi tambahan yang terdapat pada tag pembuka untuk memberikan pengaturan lebih lanjut. Atribut biasanya berupa pasangan nama dan nilai, seperti href atau src. 
+                Content adalah isi yang berada di antara tag pembuka dan penutup dalam sebuah elemen HTML. Bagian ini merupakan konten utama yang ditampilkan kepada pengguna di halaman web. </p>
+        <p><b>c.</b><b> Apakah elemen dapat ditumpuk? Apa yang terjadi bila demikian?</b></p>
+            <p>Ya bisa, juga disebut nested. Satu elemen berada di dalam elemen lainnya untuk membentuk struktur halaman yang lebih rapi dan teratur. Jika penumpukan dilakukan dengan benar, 
+                maka browser akan menampilkan konten sesuai dengan yang diharapkan. Namun, jika penulisannya salah atau tidak sesuai urutan, maka dapat menyebabkan tampilan halaman menjadi 
+                berantakan atau tidak sesuai.</p>
+    </div>
+
+    <div class="accordion" onclick="toggle(this)">
+        3. Pertanyaan seputar anchor <span>▼</span>
+    </div>
+    <div class="panel">
+        <p><b>a.</b><b> Apa yang dimaksud dengan anchor?</b></p>
+            <p>Anchor adalah elemen dalam HTML yang digunakan untuk membuat tautan atau link yang menghubungkan ke halaman lain atau bagian tertentu dalam satu halaman. Elemen ini menggunakan
+                tag &lt;a&gt;dan atribut `href` untuk menentukan tujuan, sehingga memudahkan pengguna berpindah dan mengakses informasi</p>
+        <p><b>b.</b><b> Bagaimana caranya anchor dapat berfungsi, baik dari sisi pendefinisian ataupun pengaplikasiannya?</b></p>
+            <p>Elemen anchor dibuat dengan tag &lt;a&gt; dan atribut `href` sebagai tujuan tautan, baik ke halaman lain, file, atau bagian dalam halaman. Elemen ini juga harus memiliki teks atau 
+                konten yang bisa diklik. Saat diklik, browser akan mengarahkan pengguna ke alamat pada `href`, sehingga membantu navigasi website menjadi lebih terstruktur.</p>    
+    </div>
+
+    <div class="accordion" onclick="toggle(this)">
+        4. Pertanyaan seputar multimedia <span>▼</span>
+    </div>
+    <div class="panel">
+        <p><b>Text</b></p>
+        <p><b>a.</b><b> Sebutkan tag yang dapat digunakan untuk memanipulasi konten teks pada html, serta jelaskan fungsinya secara singkat!</b></p>
+            <p><p> untuk membuat paragraf teks,&lt;h1&gt; untuk membuat judul, &lt;b&gt; untuk menebalkan teks, &lt;i&gt; untuk memiringkan teks,
+                &lt;u&gt; untuk memberi garis bawah pada teks, &lt;br&gt; untuk membuat garis baru.</p>
+        <p><b>b.</b><b> Sebutkan tag yang dapat digunakan untuk memanipulasi struktur konten teks pada html!</b></p>
+            <p>&lt;div&gt; untuk membuat blok konten, &lt;span&gt; untuk mengelompokkan teks dalam satu baris, &lt;ul&gt; untuk membuat daftar tidak berurutan, &lt;ol&gt; untuk membuat daftar berurutan, &lt;li&gt; untuk item dalam daftar.</p>
+        <p><b>Image</b></p>
+        <p><b>c.</b><b> Apabila sebuah tag image tidak menampilkan gambar sebagaimana seharusnya, apa saja yang mungkin menyebabkan hal tersebut?</b></p>
+            <P>Gambar pada tag &lt;img&gt; tidak muncul biasanya disebabkan oleh kesalahan path atau src, nama file yang tidak sesuai, file tidak ada di folder, 
+                atau URL yang tidak valid. Selain itu, bisa juga karena koneksi internet bermasalah atau kesalahan penulisan tag.</P> 
+        <p><b>d.</b><b> Apabila ternyata ada teks yang menggantikan gambar tersebut, apa yang sebenarnya terjadi?</b></p>
+            <p>Apabila muncul teks yang menggantikan gambar, berarti browser tidak berhasil memuat gambar tersebut dan menampilkan teks alternatif dari atribut alt. 
+            Teks ini berfungsi sebagai pengganti sekaligus penjelas gambar yang gagal ditampilkan.</p>
+        <p><b>Audio</b></p>
+        <p><b>a.</b><b> Bagaimana caranya untuk kita dapat memasukkan audio source dari web (non-lokal)?</b></p>
+            <p>Untuk memasukkan audio dari sumber web, gunakan tag &lt;audio&gt; dengan atribut src yang berisi URL file audio dari internet. Selain itu, 
+            tambahkan atribut controls agar pengguna dapat memutar audio langsung melalui browser.</p>
+        <p><b>Video</b></p>
+        <p><b>a.</b><b> Apa yang biasanya terjadi apabila atribut autoplay pada tag video tidak berjalan? Apa yang anda harus lakukan sehingga atribut tersebut dapat berfungsi dengan semestinya?</b></p>
+            <p>Jika atribut autoplay pada &lt;video&gt; tidak berfungsi, biasanya karena kebijakan browser yang membatasi pemutaran otomatis, terutama jika video bersuara.Solusinya adalah menambahkan atribut 
+                muted atau menunggu interaksi pengguna, karena browser umumnya hanya mengizinkan autoplay untuk video tanpa suara.</p>
+    </div>
+
+    <hr>
+
+    <h2>Data Diri</h2>
+
+    <form action="sukses.html">
+
+    <table class="form-table">
+    <tr>
+        <td class="label">Nama</td>
+        <td><input type="text" required></td>
+
+        <td class="label">NIM</td>
+        <td><input type="text" maxlength="10" required></td>
+
+        <td class="label">Tanggal</td>
+        <td><input type="date" required></td>
+    </tr>
+    </table>
+
+    <button type="submit">KIRIM</button>
+
+    </form>
+
+    </div>
+    </div>
+
+<script>
+function toggle(el) {
+    let panel = el.nextElementSibling;
+    panel.style.display = panel.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
